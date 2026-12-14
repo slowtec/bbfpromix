@@ -1,5 +1,7 @@
 # ALSA Mixer Frontend for RME Babyface Pro (FS)
 
+**This project is archived in favor of [babyface-pro-nix](<https://codeberg.org/flosse/babyface-pro-nix>)**
+
 This is a [Rust](https://www.rust-lang.org/) port of the application
 [bbfpromix](https://github.com/MrBollie/bbfpromix).
 
